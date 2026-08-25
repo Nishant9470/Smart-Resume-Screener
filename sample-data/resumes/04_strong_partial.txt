@@ -1,0 +1,4 @@
+Name: Maya Chen
+Business Intelligence Analyst
+Experience: Wrote SQL queries and built weekly Excel KPI reports for finance managers.
+Experience: Presented trends and recommendations to stakeholders.

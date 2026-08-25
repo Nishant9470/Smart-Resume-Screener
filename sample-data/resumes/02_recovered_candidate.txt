@@ -1,0 +1,7 @@
+Name: Ravi Mehta
+Operations Analyst
+Experience: Queried PostgreSQL data to automate weekly operational reports.
+Experience: Created Power BI visual reports used by regional managers to monitor fulfillment KPIs.
+Experience: Presented monthly performance insights and recommendations to operations leadership.
+Experience: Performed data cleaning and standardized delivery records before reporting in Excel.
+Experience: Partnered with stakeholders to explain reporting results.

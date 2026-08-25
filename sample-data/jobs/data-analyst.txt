@@ -1,0 +1,3 @@
+Data Analyst
+
+We are hiring a Data Analyst to query SQL databases, clean data, create business dashboards, and present insights to stakeholders. At least one year of analytical experience is required. Tableau and Excel are preferred.

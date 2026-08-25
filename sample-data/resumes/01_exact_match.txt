@@ -1,0 +1,4 @@
+Name: Aisha Patel
+Data Analyst
+Experience: Used SQL to query sales data, cleaned data quality issues, and built Tableau dashboards for executive stakeholders.
+Experience: Presented monthly KPI insights to leadership and maintained Excel reporting.
