@@ -59,6 +59,18 @@ Open `http://localhost:5173`. Backend Swagger documentation is at `http://localh
 
 Set `OPENAI_API_KEY` in `.env` to use the LLM adapter. Without a key, the app uses its conservative local Data Analyst taxonomy fallback so the synthetic demo remains runnable. Evidence verification and deterministic scoring apply in both modes.
 
+## Free deployment configuration
+
+The repository includes [`render.yaml`](render.yaml) for the FastAPI API and [`frontend/vercel.json`](frontend/vercel.json) for the Vite frontend. The intended free-tier setup is:
+
+- **Frontend:** Vercel Hobby, configured with `VITE_API_URL=https://<your-render-service>.onrender.com/api`.
+- **Backend:** Render Free Web Service, using the included Blueprint configuration.
+- **Database:** a free PostgreSQL provider such as Supabase Free, with its connection URL set as Render's `DATABASE_URL`.
+
+Required provider-side environment variables are `DATABASE_URL`, `CORS_ORIGINS` (the exact Vercel URL), and optionally `OPENAI_API_KEY`. Do not add these values to the repository. The backend works without an OpenAI key through its conservative local fallback.
+
+Free-tier behavior matters: Render Free web services spin down after 15 idle minutes and can take roughly a minute to wake; Render documents that its free Postgres expires after 30 days, so this configuration intentionally expects an external free PostgreSQL URL instead. Vercel Hobby is intended for personal/non-commercial projects and has usage caps. See the providers' current terms before deploying.
+
 ## Demo data
 
 Create a job using `sample-data/jobs/data-analyst.txt`, then upload the seven valid `.txt` files in `sample-data/resumes/`. `08_invalid.pdf` is a deliberate invalid-file fixture.
@@ -87,3 +99,4 @@ The current verified results are:
 - [Evaluation](docs/evaluation.md)
 - [Ethics and limitations](docs/ethics-and-limitations.md)
 - [2–3 minute demo script](docs/demo-script.md)
+- [Free deployment instructions](docs/deployment.md)
