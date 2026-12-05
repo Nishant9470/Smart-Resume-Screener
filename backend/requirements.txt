@@ -1,4 +1,8 @@
 fastapi>=0.110,<1
+# FastAPI 0.165.1 calls OpenTelemetry's logger API with positional optional arguments.
+# OpenTelemetry 1.46.0 made them keyword-only; 1.46.1 restores positional compatibility.
+# Pin the upstream regression fix rather than allowing the broken 1.46.0 release.
+opentelemetry-api==1.46.1; python_version >= "3.10"
 uvicorn[standard]>=0.27
 sqlalchemy>=2.0
 psycopg[binary]>=3.1
